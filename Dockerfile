@@ -1,4 +1,4 @@
-FROM ghcr.io/linuxserver/baseimage-alpine:3.21
+FROM ghcr.io/linuxserver/baseimage-alpine:3.25
 
 LABEL maintainer "Nicolas Coutin <ilshidur@gmail.com>"
 
