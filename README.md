@@ -78,8 +78,8 @@ docker run \
 
 ## Versions
 
-* Alpine base image : `3.21` using the Edge Repository.
-* Tor : `0.4.8.14-r1` ([alpine package](https://pkgs.alpinelinux.org/package/edge/community/x86/tor))
+* Alpine base image : `3.25`.
+* Tor : `0.4.9.18-r0` ([alpine package](https://pkgs.alpinelinux.org/package/v3.25/community/x86_64/tor))
 
 ### Docker images versioning
 
